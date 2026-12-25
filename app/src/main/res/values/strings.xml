@@ -1,0 +1,195 @@
+<resources>
+    <string name="app_name">General Store</string>
+    <string name="app_subtitle">Smart Business Management System</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_sales">Sales</string>
+    <string name="nav_products">Products</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_more">More</string>
+
+    <!-- Auth & Onboarding -->
+    <string name="welcome_headline">Run Your Store Smarter</string>
+    <string name="welcome_subhead">Offline-first POS billing, inventory, Udhaar ledger, accounting &amp; secure cloud sync — one store per Google account.</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="signing_in">Signing in…</string>
+    <string name="auth_security_note">Your data is strictly isolated by your Google UID. Passwords are never stored.</string>
+    <string name="auth_cancelled">Sign-in was cancelled. Tap to try again.</string>
+    <string name="store_setup_title">Set Up Your Store</string>
+    <string name="store_setup_subtitle">Register your single store profile linked to this Google account.</string>
+    <string name="store_name">Store Name</string>
+    <string name="owner_name">Owner Name</string>
+    <string name="country">Country</string>
+    <string name="city">City</string>
+    <string name="currency">Currency</string>
+    <string name="language">Language</string>
+    <string name="address">Address</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="save_and_continue">Save &amp; Open Dashboard</string>
+    <string name="field_required">This field is required</string>
+
+    <!-- Dashboard -->
+    <string name="today_sales">Today\'s Sales</string>
+    <string name="today_purchases">Today\'s Purchases</string>
+    <string name="today_expenses">Today\'s Expenses</string>
+    <string name="today_profit">Today\'s Profit</string>
+    <string name="total_stock_value">Stock Value</string>
+    <string name="total_customers">Customers</string>
+    <string name="total_suppliers">Suppliers</string>
+    <string name="customer_outstanding">Customer Udhaar</string>
+    <string name="supplier_outstanding">Supplier Payable</string>
+    <string name="low_stock_products">Low Stock</string>
+    <string name="expiring_products">Expiring Soon</string>
+    <string name="cash_in_hand">Cash in Hand</string>
+    <string name="total_transactions">Transactions</string>
+    <string name="global_search_hint">Search products, bills, customers…</string>
+    <string name="sync_status_synced">Cloud Synced</string>
+    <string name="sync_status_pending">%d pending offline</string>
+    <string name="sync_now">Sync Now</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="new_sale">New Sale</string>
+    <string name="add_product">Add Product</string>
+    <string name="new_purchase">Purchase</string>
+    <string name="add_expense">Expense</string>
+
+    <!-- Common Actions -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="search">Search</string>
+    <string name="close">Close</string>
+    <string name="confirm">Confirm</string>
+    <string name="share">Share</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="export_pdf">PDF Invoice</string>
+    <string name="share_whatsapp">WhatsApp</string>
+    <string name="print_receipt">Print Receipt</string>
+    <string name="all">All</string>
+    <string name="no_records">No records found yet</string>
+    <string name="loading">Loading…</string>
+    <string name="retry">Retry</string>
+    <string name="offline_saved">Saved offline. Will sync automatically.</string>
+
+    <!-- Products -->
+    <string name="product_name">Product Name</string>
+    <string name="barcode">Barcode</string>
+    <string name="sku">SKU</string>
+    <string name="category">Category</string>
+    <string name="brand">Brand</string>
+    <string name="purchase_price">Purchase Price</string>
+    <string name="selling_price">Selling Price</string>
+    <string name="wholesale_price">Wholesale Price</string>
+    <string name="unit">Unit</string>
+    <string name="current_stock">Current Stock</string>
+    <string name="min_stock">Minimum Stock</string>
+    <string name="expiry_date">Expiry Date (YYYY-MM-DD)</string>
+    <string name="description">Description</string>
+    <string name="generate_barcode">Generate Barcode</string>
+    <string name="low_stock_badge">Low Stock</string>
+    <string name="out_of_stock_badge">Out of Stock</string>
+    <string name="expiring_badge">Expiring</string>
+    <string name="import_csv">Import CSV</string>
+    <string name="empty_products_tip">Add your first product to start fast POS billing and stock tracking.</string>
+
+    <!-- POS & Sales -->
+    <string name="pos_title">Point of Sale</string>
+    <string name="sales_history">Sales History</string>
+    <string name="cart">Cart</string>
+    <string name="empty_cart">Tap products to add to bill</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="discount">Discount</string>
+    <string name="tax">Tax</string>
+    <string name="grand_total">Grand Total</string>
+    <string name="amount_received">Amount Received</string>
+    <string name="remaining_balance">Balance Due</string>
+    <string name="change_to_return">Change</string>
+    <string name="payment_cash">Cash</string>
+    <string name="payment_bank">Bank</string>
+    <string name="payment_digital">Digital</string>
+    <string name="payment_credit">Credit (Udhaar)</string>
+    <string name="complete_sale">Complete Sale</string>
+    <string name="walk_in_customer">Walk-in Customer</string>
+    <string name="return_sale">Return Sale</string>
+    <string name="sale_completed">Sale completed &amp; stock updated!</string>
+    <string name="sale_returned">Sale returned &amp; accounts reversed.</string>
+    <string name="insufficient_stock">Insufficient stock</string>
+
+    <!-- More Modules -->
+    <string name="module_purchases">Purchases</string>
+    <string name="module_inventory">Inventory Ledger</string>
+    <string name="module_customers">Customers</string>
+    <string name="module_suppliers">Suppliers</string>
+    <string name="module_credit">Credit &amp; Udhaar</string>
+    <string name="module_expenses">Expenses</string>
+    <string name="module_accounting">Accounting &amp; Cash Book</string>
+    <string name="module_notifications">Notifications</string>
+    <string name="module_backup">Backup &amp; Restore</string>
+    <string name="module_settings">Store Settings</string>
+    <string name="module_barcodes">Barcode Generator</string>
+    <string name="module_privacy">Privacy &amp; Account</string>
+
+    <!-- Customers / Suppliers / Udhaar -->
+    <string name="add_customer">Add Customer</string>
+    <string name="add_supplier">Add Supplier</string>
+    <string name="whatsapp_number">WhatsApp Number</string>
+    <string name="opening_balance">Opening Balance</string>
+    <string name="record_payment">Record Payment</string>
+    <string name="payment_amount">Payment Amount</string>
+    <string name="reference_note">Reference / Note</string>
+    <string name="total_purchases">Total Purchases</string>
+    <string name="total_payments">Total Payments</string>
+    <string name="send_reminder">Send Reminder</string>
+
+    <!-- Inventory -->
+    <string name="stock_adjustment">Adjust Stock</string>
+    <string name="stock_in">Stock In</string>
+    <string name="stock_out">Stock Out</string>
+    <string name="damaged">Damaged</string>
+    <string name="expired">Expired</string>
+    <string name="reason">Reason</string>
+    <string name="quantity">Quantity</string>
+    <string name="movement_history">Movement Ledger</string>
+
+    <!-- Expenses & Accounting -->
+    <string name="expense_category">Category</string>
+    <string name="amount">Amount</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="daily_cash_book">Daily Cash Book</string>
+    <string name="cash_in">Cash In</string>
+    <string name="cash_out">Cash Out</string>
+    <string name="gross_profit">Gross Profit</string>
+    <string name="net_profit">Net Profit</string>
+    <string name="revenue">Revenue</string>
+    <string name="cogs">Cost of Goods Sold</string>
+    <string name="operating_expenses">Operating Expenses</string>
+    <string name="accounts_receivable">Accounts Receivable</string>
+    <string name="accounts_payable">Accounts Payable</string>
+
+    <!-- Reports -->
+    <string name="period_today">Today</string>
+    <string name="period_week">7 Days</string>
+    <string name="period_month">30 Days</string>
+    <string name="period_year">Year</string>
+    <string name="best_selling">Best-Selling Products</string>
+    <string name="slow_moving">Slow-Moving / Low Stock</string>
+    <string name="sales_trend">Sales Trend</string>
+
+    <!-- Settings & Backup -->
+    <string name="theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="app_lock">App Lock (Biometric)</string>
+    <string name="tax_percent">Default Tax %</string>
+    <string name="receipt_footer">Receipt Footer</string>
+    <string name="create_backup">Create Encrypted Backup</string>
+    <string name="restore_backup">Restore Backup</string>
+    <string name="backup_hint">Backups are encrypted with AES-256 and saved privately on device or shared safely to your Drive.</string>
+    <string name="last_backup">Last Backup</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="delete_account">Delete Account &amp; Cloud Data</string>
+    <string name="delete_account_warning">This removes your Firebase cloud profile. Local offline records remain safe on this device.</string>
+    <string name="ad_label">Sponsored</string>
+</resources>

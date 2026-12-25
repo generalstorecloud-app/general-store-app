@@ -1,0 +1,6 @@
+{
+  "name": "General Store",
+  "description": "Smart Business Management System for retail shops, grocery stores, and kiryana businesses with offline-first POS, inventory, Udhaar ledger, accounting, and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

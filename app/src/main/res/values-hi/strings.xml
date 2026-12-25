@@ -1,0 +1,195 @@
+<resources>
+    <string name="app_name">General Store</string>
+    <string name="app_subtitle">स्मार्ट बिज़नेस मैनेजमेंट सिस्टम</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">होम</string>
+    <string name="nav_sales">बिक्री</string>
+    <string name="nav_products">उत्पाद</string>
+    <string name="nav_reports">रिपोर्ट</string>
+    <string name="nav_more">अधिक</string>
+
+    <!-- Auth & Onboarding -->
+    <string name="welcome_headline">अपनी दुकान स्मार्ट तरीके से चलाएं</string>
+    <string name="welcome_subhead">ऑफ़लाइन POS बिलिंग, स्टॉक, उधार खाता, अकाउंटिंग और सुरक्षित क्लाउड सिंक — एक गूगल अकाउंट पर एक स्टोर।</string>
+    <string name="continue_with_google">Google के साथ जारी रखें</string>
+    <string name="signing_in">साइन इन हो रहा है…</string>
+    <string name="auth_security_note">आपका डेटा आपके Google UID से सुरक्षित है। पासवर्ड कभी सेव नहीं होता।</string>
+    <string name="auth_cancelled">साइन इन रद्द हो गया। पुनः प्रयास करें।</string>
+    <string name="store_setup_title">अपना स्टोर सेट करें</string>
+    <string name="store_setup_subtitle">इस Google अकाउंट से अपना स्टोर रजिस्टर करें।</string>
+    <string name="store_name">स्टोर का नाम</string>
+    <string name="owner_name">मालिक का नाम</string>
+    <string name="country">देश</string>
+    <string name="city">शहर</string>
+    <string name="currency">मुद्रा</string>
+    <string name="language">भाषा</string>
+    <string name="address">पता</string>
+    <string name="phone_number">फ़ोन नंबर</string>
+    <string name="save_and_continue">सेव करें और डैशबोर्ड खोलें</string>
+    <string name="field_required">यह फ़ील्ड आवश्यक है</string>
+
+    <!-- Dashboard -->
+    <string name="today_sales">आज की बिक्री</string>
+    <string name="today_purchases">आज की खरीद</string>
+    <string name="today_expenses">आज के खर्च</string>
+    <string name="today_profit">आज का लाभ</string>
+    <string name="total_stock_value">स्टॉक मूल्य</string>
+    <string name="total_customers">ग्राहक</string>
+    <string name="total_suppliers">सप्लायर</string>
+    <string name="customer_outstanding">ग्राहक उधार</string>
+    <string name="supplier_outstanding">सप्लायर देय</string>
+    <string name="low_stock_products">कम स्टॉक</string>
+    <string name="expiring_products">जल्द एक्सपायर</string>
+    <string name="cash_in_hand">उपलब्ध नकद</string>
+    <string name="total_transactions">लेन-देन</string>
+    <string name="global_search_hint">उत्पाद, बिल या ग्राहक खोजें…</string>
+    <string name="sync_status_synced">क्लाउड सिंक</string>
+    <string name="sync_status_pending">%d ऑफ़लाइन लंबित</string>
+    <string name="sync_now">सिंक करें</string>
+    <string name="quick_actions">त्वरित विकल्प</string>
+    <string name="new_sale">नई बिक्री</string>
+    <string name="add_product">उत्पाद जोड़ें</string>
+    <string name="new_purchase">खरीद</string>
+    <string name="add_expense">खर्च</string>
+
+    <!-- Common Actions -->
+    <string name="save">सेव करें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="delete">हटाएं</string>
+    <string name="edit">संपादित करें</string>
+    <string name="search">खोजें</string>
+    <string name="close">बंद करें</string>
+    <string name="confirm">पुष्टि करें</string>
+    <string name="share">शेयर करें</string>
+    <string name="export_csv">CSV निर्यात</string>
+    <string name="export_pdf">PDF बिल</string>
+    <string name="share_whatsapp">WhatsApp</string>
+    <string name="print_receipt">प्रिंट रसीद</string>
+    <string name="all">सभी</string>
+    <string name="no_records">अभी कोई रिकॉर्ड नहीं है</string>
+    <string name="loading">लोड हो रहा है…</string>
+    <string name="retry">पुनः प्रयास करें</string>
+    <string name="offline_saved">ऑफ़लाइन सेव किया गया। इंटरनेट आने पर सिंक होगा।</string>
+
+    <!-- Products -->
+    <string name="product_name">उत्पाद का नाम</string>
+    <string name="barcode">बारकोड</string>
+    <string name="sku">SKU</string>
+    <string name="category">श्रेणी</string>
+    <string name="brand">ब्रांड</string>
+    <string name="purchase_price">खरीद मूल्य</string>
+    <string name="selling_price">बिक्री मूल्य</string>
+    <string name="wholesale_price">थोक मूल्य</string>
+    <string name="unit">इकाई</string>
+    <string name="current_stock">वर्तमान स्टॉक</string>
+    <string name="min_stock">न्यूनतम स्टॉक</string>
+    <string name="expiry_date">एक्सपायरी तिथि (YYYY-MM-DD)</string>
+    <string name="description">विवरण</string>
+    <string name="generate_barcode">बारकोड बनाएं</string>
+    <string name="low_stock_badge">कम स्टॉक</string>
+    <string name="out_of_stock_badge">स्टॉक समाप्त</string>
+    <string name="expiring_badge">एक्सपायरिंग</string>
+    <string name="import_csv">CSV आयात</string>
+    <string name="empty_products_tip">तेज़ बिलिंग और स्टॉक ट्रैकिंग शुरू करने के लिए पहला उत्पाद जोड़ें।</string>
+
+    <!-- POS & Sales -->
+    <string name="pos_title">पॉइंट ऑफ़ सेल</string>
+    <string name="sales_history">बिक्री इतिहास</string>
+    <string name="cart">कार्ट</string>
+    <string name="empty_cart">बिल में जोड़ने के लिए उत्पाद चुनें</string>
+    <string name="subtotal">उप-योग</string>
+    <string name="discount">छूट</string>
+    <string name="tax">टैक्स</string>
+    <string name="grand_total">कुल राशि</string>
+    <string name="amount_received">प्राप्त राशि</string>
+    <string name="remaining_balance">बाकी राशि</string>
+    <string name="change_to_return">वापसी</string>
+    <string name="payment_cash">नकद</string>
+    <string name="payment_bank">बैंक</string>
+    <string name="payment_digital">डिजिटल</string>
+    <string name="payment_credit">उधार</string>
+    <string name="complete_sale">बिक्री पूरी करें</string>
+    <string name="walk_in_customer">सामान्य ग्राहक</string>
+    <string name="return_sale">वापसी</string>
+    <string name="sale_completed">बिक्री पूरी और स्टॉक अपडेट हुआ!</string>
+    <string name="sale_returned">बिक्री वापस और खाता समायोजित।</string>
+    <string name="insufficient_stock">अपर्याप्त स्टॉक</string>
+
+    <!-- More Modules -->
+    <string name="module_purchases">खरीद</string>
+    <string name="module_inventory">इन्वेंटरी लेजर</string>
+    <string name="module_customers">ग्राहक</string>
+    <string name="module_suppliers">सप्लायर</string>
+    <string name="module_credit">उधार और वसूली</string>
+    <string name="module_expenses">खर्च</string>
+    <string name="module_accounting">अकाउंटिंग व कैश बुक</string>
+    <string name="module_notifications">सूचनाएं</string>
+    <string name="module_backup">बैकअप और रीस्टोर</string>
+    <string name="module_settings">स्टोर सेटिंग्स</string>
+    <string name="module_barcodes">बारकोड जनरेटर</string>
+    <string name="module_privacy">प्राइवेसी और अकाउंट</string>
+
+    <!-- Customers / Suppliers / Udhaar -->
+    <string name="add_customer">ग्राहक जोड़ें</string>
+    <string name="add_supplier">सप्लायर जोड़ें</string>
+    <string name="whatsapp_number">WhatsApp नंबर</string>
+    <string name="opening_balance">प्रारंभिक शेष</string>
+    <string name="record_payment">भुगतान दर्ज करें</string>
+    <string name="payment_amount">भुगतान राशि</string>
+    <string name="reference_note">संदर्भ / नोट</string>
+    <string name="total_purchases">कुल खरीद</string>
+    <string name="total_payments">कुल भुगतान</string>
+    <string name="send_reminder">रिमाइंडर भेजें</string>
+
+    <!-- Inventory -->
+    <string name="stock_adjustment">स्टॉक समायोजन</string>
+    <string name="stock_in">स्टॉक इन</string>
+    <string name="stock_out">स्टॉक आउट</string>
+    <string name="damaged">क्षतिग्रस्त</string>
+    <string name="expired">एक्सपायर्ड</string>
+    <string name="reason">कारण</string>
+    <string name="quantity">मात्रा</string>
+    <string name="movement_history">स्टॉक मूवमेंट लेजर</string>
+
+    <!-- Expenses & Accounting -->
+    <string name="expense_category">श्रेणी</string>
+    <string name="amount">राशि</string>
+    <string name="payment_method">भुगतान माध्यम</string>
+    <string name="daily_cash_book">दैनिक कैश बुक</string>
+    <string name="cash_in">कैश इन</string>
+    <string name="cash_out">कैश आउट</string>
+    <string name="gross_profit">सकल लाभ</string>
+    <string name="net_profit">शुद्ध लाभ</string>
+    <string name="revenue">राजस्व</string>
+    <string name="cogs">बिके माल की लागत</string>
+    <string name="operating_expenses">परिचालन खर्च</string>
+    <string name="accounts_receivable">प्राप्य खाते</string>
+    <string name="accounts_payable">देय खाते</string>
+
+    <!-- Reports -->
+    <string name="period_today">आज</string>
+    <string name="period_week">7 दिन</string>
+    <string name="period_month">30 दिन</string>
+    <string name="period_year">वर्ष</string>
+    <string name="best_selling">सर्वाधिक बिकने वाले उत्पाद</string>
+    <string name="slow_moving">धीमी बिक्री / कम स्टॉक</string>
+    <string name="sales_trend">बिक्री ट्रेंड</string>
+
+    <!-- Settings & Backup -->
+    <string name="theme">थीम</string>
+    <string name="theme_system">सिस्टम</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="app_lock">ऐप लॉक (बायोमेट्रिक)</string>
+    <string name="tax_percent">डिफ़ॉल्ट टैक्स %</string>
+    <string name="receipt_footer">रसीद फ़ुटर संदेश</string>
+    <string name="create_backup">एन्क्रिप्टेड बैकअप बनाएं</string>
+    <string name="restore_backup">बैकअप रीस्टोर करें</string>
+    <string name="backup_hint">बैकअप AES-256 से सुरक्षित रहता है और आप इसे अपने Google Drive पर सेव कर सकते हैं।</string>
+    <string name="last_backup">पिछला बैकअप</string>
+    <string name="sign_out">साइन आउट</string>
+    <string name="delete_account">अकाउंट और क्लाउड डेटा हटाएं</string>
+    <string name="delete_account_warning">यह केवल क्लाउड प्रोफ़ाइल हटाता है। ऑफ़लाइन डेटा इस डिवाइस पर सुरक्षित रहेगा।</string>
+    <string name="ad_label">प्रायोजित</string>
+</resources>
